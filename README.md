@@ -1,24 +1,21 @@
-# Juan Francisco Kurucz
+# Juan Francisco Kurucz  
+**Lead Machine Learning Engineer @ [Tryolabs](https://tryolabs.com) • Professor @ [Universidad Católica del Uruguay (UCU)](https://ucu.edu.uy) • IEEE Contributor • AI & Software Innovator**
 
-Hi there 👋
+## Professional Overview  
+I'm a seasoned **AI** & **machine learning** expert building **scalable MLOps solutions** and cutting-edge applications in **NLP, computer vision, forecasting**, and more. I lead innovative projects at Tryolabs while teaching the next generation of tech talent at UCU. With strong IEEE ties and a passion for **entrepreneurship** and **game development**, I bridge the gap between academic theory and practical, production-ready software.
 
-I am a highly skilled and experienced computer scientist with a passion for using technology to improve the world. I specialize in software engineering, machine learning, and artificial intelligence, leveraging my expertise to develop innovative solutions across various industries.
+## What You'll Find Here  
+- **AI/ML Projects:** End-to-end pipelines, LLM experimentation, and computer vision applications.  
+- **Software Engineering Tools:** Automation scripts, dev tools, and full-stack projects built in Python, Node.js, and React.  
+- **Creative Tech:** Indie game prototypes and interactive experiences merging AI with game design.
 
-## About Me
+## Thought Leadership & Blog  
+I regularly publish insights on **AI trends**, **MLOps best practices**, and industry innovations on my [blog](https://juanfkurucz.com/blog) and through tech talks featured in IEEE events and on the [Tryolabs Blog](https://tryolabs.com/blog).
 
-- **Lead Machine Learning Engineer at Tryolabs**  
-  I craft scalable and robust machine learning solutions for diverse industries, focusing on MLOps, generative AI with LLMs, forecasting, and computer vision. My role involves developing cutting-edge solutions and ensuring efficient integration and system architectures alongside a talented team of engineers and developers.
+## Let’s Connect  
+I’m always open to collaboration or discussing the future of AI and tech.  
+- **Email:** [juanfkurucz@gmail.com](mailto:juanfkurucz@gmail.com)  
+- **LinkedIn:** [Juan Francisco Kurucz](https://www.linkedin.com/in/juanfkurucz/)  
+- **Twitter (X):** [@juanfkurucz](https://twitter.com/juanfkurucz)  
+- **Website:** [juanfkurucz.com](https://juanfkurucz.com)
 
-- **Professor of Software Engineering at Universidad Católica del Uruguay (UCU)**  
-  I teach courses on artificial intelligence, data structures, and programming using Team-Based Learning (TBL) methodologies. I am passionate about sharing my knowledge and helping cultivate the next generation of tech innovators.
-
-## Personal Interests
-
-As a game developer, I have proven myself to be creative and adaptable, approaching problems from unique angles. I enjoy staying active and exploring my creative interests in my free time.
-
-## Contact
-
-- Email: juanfkurucz@gmail.com
-- LinkedIn: [Juan Francisco Kurucz](https://www.linkedin.com/in/juanfkurucz/)
-- Personal Website: [www.juanfkurucz.com](https://www.juanfkurucz.com/)
-- GitHub: [juanfkurucz](https://github.com/juanfkurucz)
