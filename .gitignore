@@ -1,0 +1,29 @@
+# Repo-adapter baseline .gitignore.
+# Merge these entries into the target repo's .gitignore. See DEV_ENVIRONMENT.md
+# and AGENTS.md: keep dependencies, build output, tool data, and worktrees off
+# the OS drive and out of version control.
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build output
+dist/
+build/
+.next/
+out/
+target/
+coverage/
+
+# Git worktrees (kept on the data drive, never committed)
+.worktrees/
+
+# Local agent & CI scratch
+.claude/
+.tmp/
+.tmp-ci/
+
+# Editor / OS metadata
+.DS_Store
+Thumbs.db
