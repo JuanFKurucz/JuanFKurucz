@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "repo_id": "JuanFKurucz/JuanFKurucz",
+  "package_manager": "none",
+  "commands": {
+    "setup": "true",
+    "hook_pre_commit": "true",
+    "ci_fast": "npx --yes markdownlint-cli2 \"**/*.md\"",
+    "ci_pr": "npx --yes markdownlint-cli2 \"**/*.md\"",
+    "ci_full": "npx --yes markdownlint-cli2 \"**/*.md\"",
+    "lint": "npx --yes markdownlint-cli2 \"**/*.md\"",
+    "test": "true",
+    "typecheck": "true",
+    "build": "true"
+  },
+  "risk_paths": {
+    "critical": [
+      ".github/workflows/**",
+      "publish/**",
+      "deploy/**",
+      "redirects/**",
+      "netlify.toml",
+      "vercel.json"
+    ],
+    "high": [
+      "docs/**/index.md",
+      "docs/**/README.md",
+      "mkdocs.yml",
+      "docusaurus.config.*",
+      "vitepress.config.*",
+      "sidebars.*",
+      "nav.*",
+      "_redirects"
+    ],
+    "medium": [
+      "docs/**",
+      "content/**",
+      "src/content/**",
+      "examples/**",
+      "images/**",
+      "assets/**"
+    ],
+    "low": [
+      "*.md",
+      "notes/**"
+    ]
+  },
+  "merge_policy": {
+    "default_strategy": "squash",
+    "requires_human_review_for": [
+      "high",
+      "critical"
+    ],
+    "automerge": {
+      "enabled": false,
+      "max_risk": "low"
+    },
+    "required_checks": [
+      "local pre-commit",
+      "ci:pr"
+    ]
+  },
+  "github": {
+    "default_branch": "master"
+  },
+  "codex": {
+    "agent_profile": "docs",
+    "allow_mcp": false
+  }
+}

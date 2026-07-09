@@ -1,0 +1,98 @@
+name: Feature request
+description: Propose new or expanded behavior that needs implementation.
+title: "[Feature]: "
+labels:
+  - type:feature
+  - status:ready
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the user or operator problem first, then the smallest useful change.
+        Follow [AGENT_WORKFLOW.md](../../AGENT_WORKFLOW.md) and the harness operating model for lanes, risk gating, and merge policy.
+  - type: input
+    id: stable_id
+    attributes:
+      label: Stable ID
+      description: Existing tracker ID, if one exists.
+      placeholder: HE-123
+  - type: input
+    id: area
+    attributes:
+      label: Area / domain
+      description: Primary domain label for routing (see the repo label vocabulary).
+      placeholder: domain:github
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences describing the requested feature.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user, operator, or system problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Smallest useful behavior or interface to add.
+    validations:
+      required: true
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Non-goals
+      description: Related behavior that should not be included.
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes required for completion.
+      placeholder: |
+        - Users can complete the workflow locally.
+        - Documentation explains the new behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Blocking issues, PRs, or decisions.
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      description: Highest expected risk class.
+      options:
+        - low
+        - medium
+        - high
+        - critical
+    validations:
+      required: true
+  - type: dropdown
+    id: agent_suitability
+    attributes:
+      label: Agent suitability
+      description: Can an autonomous worker agent (agent:worker) implement this, or is human involvement required?
+      options:
+        - "Yes: safe for an autonomous worker agent"
+        - "Partial: agent drafts, human reviews high-risk paths"
+        - "No: human implementer required"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification and test plan
+      description: Local commands, tests, or evidence expected before merge.
+      placeholder: |
+        - npm run hook:pre-commit
+        - npm run ci:pr
+    validations:
+      required: true

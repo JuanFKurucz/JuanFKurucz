@@ -1,0 +1,96 @@
+name: Documentation request
+description: Request documentation changes, corrections, or source-of-truth updates.
+title: "[Docs]: "
+labels:
+  - type:docs
+  - status:ready
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Documentation work should identify the source of truth, intended audience, and verification evidence.
+        Follow [AGENT_WORKFLOW.md](../../AGENT_WORKFLOW.md) and the harness operating model for lanes, risk gating, and merge policy.
+  - type: input
+    id: stable_id
+    attributes:
+      label: Stable ID
+      description: Existing tracker ID, if one exists.
+      placeholder: HE-123
+  - type: input
+    id: area
+    attributes:
+      label: Area / domain
+      description: Primary domain label for routing (see the repo label vocabulary).
+      placeholder: domain:docs
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences describing the requested docs change.
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Audience
+      description: Who needs this documentation?
+      placeholder: New contributors, maintainers, operators, or reviewers.
+    validations:
+      required: true
+  - type: textarea
+    id: source_of_truth
+    attributes:
+      label: Source of truth
+      description: Existing docs, code, decisions, or external sources the change should align with.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Docs pages, sections, examples, or diagrams to update.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance criteria
+      description: Checks that define the docs work as complete.
+      placeholder: |
+        - Links are valid.
+        - The changed docs explain verification and rollback where relevant.
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      description: Highest expected risk class.
+      options:
+        - low
+        - medium
+        - high
+        - critical
+    validations:
+      required: true
+  - type: dropdown
+    id: agent_suitability
+    attributes:
+      label: Agent suitability
+      description: Can an autonomous worker agent (agent:worker) implement this, or is human involvement required?
+      options:
+        - "Yes: safe for an autonomous worker agent"
+        - "Partial: agent drafts, human reviews high-risk paths"
+        - "No: human implementer required"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification and test plan
+      description: Local commands, link checks, or evidence expected before merge.
+      placeholder: |
+        - npm run hook:pre-commit
+        - npm run ci:pr
+    validations:
+      required: true

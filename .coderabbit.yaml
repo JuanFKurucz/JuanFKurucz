@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+early_access: false
+tone_instructions: "Be direct, concrete, and focused on correctness, safety, and missing verification evidence."
+
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  review_status: true
+  review_details: false
+  commit_status: true
+  fail_commit_status: false
+  collapse_walkthrough: false
+  changed_files_summary: true
+  sequence_diagrams: false
+  estimate_code_review_effort: true
+  assess_linked_issues: true
+  related_issues: true
+  related_prs: true
+  suggested_labels: false
+  auto_apply_labels: false
+  suggested_reviewers: false
+  auto_assign_reviewers: false
+  in_progress_fortune: false
+  poem: false
+  enable_prompt_for_ai_agents: false
+  abort_on_close: true
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: false
+    ignore_title_keywords:
+      - WIP
+      - Draft
+  path_filters:
+    - "!dist/**"
+    - "!build/**"
+    - "!coverage/**"
+    - "!node_modules/**"
+    - "!docs/gpt-deep-research/**"
+  path_instructions:
+    - path: "AGENTS.md"
+      instructions: "Check that repo-local instructions preserve the Harness Eng instruction hierarchy, one-issue-per-PR rule, and local verification requirements."
+    - path: "src/**"
+      instructions: "Prioritize correctness, edge cases, regression risk, linked-issue scope, and whether local tests cover changed behavior."
+    - path: "packages/**"
+      instructions: "Check package boundary changes, exported APIs, deterministic behavior, and command/test contract updates."
+    - path: "tests/**"
+      instructions: "Check that tests assert behavior, use deterministic fixtures, avoid live network/secrets/time coupling, and document skipped coverage."
+    - path: "test/**"
+      instructions: "Check that tests assert behavior, use deterministic fixtures, avoid live network/secrets/time coupling, and document skipped coverage."
+    - path: "__tests__/**"
+      instructions: "Check that tests assert behavior, use deterministic fixtures, avoid live network/secrets/time coupling, and document skipped coverage."
+    - path: "infra/**"
+      instructions: "Review least privilege, secret handling, destructive operations, rollback evidence, and whether local verification covers infrastructure changes."
+    - path: "deploy/**"
+      instructions: "Review least privilege, secret handling, destructive operations, rollback evidence, and whether local verification covers infrastructure changes."
+    - path: "Dockerfile"
+      instructions: "Review least privilege, secret handling, destructive operations, rollback evidence, and whether local verification covers infrastructure changes."
+    - path: "SECURITY.md"
+      instructions: "Review least privilege, secret handling, destructive operations, rollback evidence, and whether local verification covers infrastructure changes."
+    - path: "generated/**"
+      instructions: "Treat generated files as derived output; verify the source change and regeneration command are present, and discourage manual-only edits."
+    - path: "**/generated/**"
+      instructions: "Treat generated files as derived output; verify the source change and regeneration command are present, and discourage manual-only edits."
+    - path: "templates/repo-adapter/**"
+      instructions: "Check that adapter templates stay stack-neutral unless a variant owns the stack-specific behavior, and that hosted CI is not treated as authoritative without local fallback."
+    - path: "docs/project/**"
+      instructions: "Check stable IDs, labels, dependencies, and dry-run/apply scope so generated GitHub state remains deterministic."
+    - path: "tools/github/**"
+      instructions: "Check that GitHub mutations stay behind explicit apply flags, dry-runs are safe, and reruns do not duplicate labels, milestones, or issues."
+    - path: "schemas/**"
+      instructions: "Check that schemas are strict enough for deterministic validation while keeping required fields aligned with the seed files and templates."
+    - path: ".github/workflows/**"
+      instructions: "Review permissions, secret exposure, cache correctness, merge_group compatibility, and whether a local pre-commit or PR gate fallback is documented."
+    - path: "docs/**"
+      instructions: "Check clarity, consistency, source-derived claims, and whether examples are actionable without relying on unavailable hosted automation."
+
+chat:
+  auto_reply: true
+
+issue_enrichment:
+  auto_enrich:
+    enabled: false
