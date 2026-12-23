@@ -2,7 +2,7 @@
 
 ## Repo Mission
 
-Describe the documentation set, audience, and source-of-truth boundaries in one or two concrete sentences.
+This repository is the GitHub profile of Francisco Kurucz: `README.md` is what visitors of the profile read. Its facts come from https://juanfkurucz.com, so change them there first and never claim more here than the site does.
 
 ## Workflow
 
