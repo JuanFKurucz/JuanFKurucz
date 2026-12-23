@@ -13,12 +13,12 @@ them too.
   documentation links and repairs only the ones it can prove. Written in Rust,
   as a command and a GitHub Action.
 - **[Hybrid Summary](https://hybrid-summary.web.app)**: a reader for long books,
-  with AI that runs on your device.
+  with AI that runs on your device by default.
   [Code](https://github.com/JuanFKurucz/hybrid-summary).
 
-The rest, private ones included, is in the
-[knowledge graph](https://juanfkurucz.com/graph) of my site, and what changed
-lately is in the [changelog](https://juanfkurucz.com/changelog).
+More of my personal projects, some of them private, are in the
+[knowledge graph](https://juanfkurucz.com/graph) of my site. What changed lately
+is in the [changelog](https://juanfkurucz.com/changelog).
 
 ## Open source
 
@@ -30,8 +30,8 @@ pandas, CPython, LangChain and [other projects](https://juanfkurucz.com/graph).
 - [Classes at UCU](https://juanfkurucz.com/teaching), from first steps in Python
   to language models
 - [Articles and research](https://juanfkurucz.com/writing)
-- [Courses and certifications](https://juanfkurucz.com/learning), with links to
-  verify them
+- [Courses and certifications](https://juanfkurucz.com/learning), most with a
+  link to verify them
 
 ## Say hi
 
