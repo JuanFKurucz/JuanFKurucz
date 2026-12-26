@@ -7,11 +7,11 @@ Uruguay.**
 I take AI agents from prototype to production, and I teach other people to build
 them too.
 
-## Projects you can use
+## Projects you can try
 
-- **[provenfix](https://github.com/JuanFKurucz/provenfix)**: finds broken
-  documentation links and repairs only the ones it can prove. Written in Rust,
-  as a command and a GitHub Action.
+- **[provenfix](https://github.com/JuanFKurucz/provenfix)**: a work in
+  progress that finds broken documentation links. The goal is to have proof
+  before each repair. Written in Rust, with no release yet.
 - **[Hybrid Summary](https://hybrid-summary.web.app)**: a reader for long books,
   with AI that runs on your device by default.
   [Code](https://github.com/JuanFKurucz/hybrid-summary).
@@ -22,8 +22,9 @@ is in the [changelog](https://juanfkurucz.com/changelog).
 
 ## Open source
 
-I fix things in the tools I use. My changes are in Hugging Face transformers,
-pandas, CPython, LangChain and [other projects](https://juanfkurucz.com/graph).
+I fix small things in the tools I use, mostly docs and examples. My changes are
+in Hugging Face transformers, pandas, CPython, LangChain and
+[other projects](https://juanfkurucz.com/graph).
 
 ## Teaching and writing
 
